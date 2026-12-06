@@ -1,0 +1,49 @@
+tests/verify_partial_msix.ps1
+  s_bad5f2e632f4ab::t_63e638333b4561 1-32
+scripts/build_partial_msix.ps1
+  s_bad5f2e632f4ab::t_dbe502795ea318 1-38
+package/PartialTrust.appxmanifest
+  s_bad5f2e632f4ab::t_3e7d577b1cc25d 1-198
+include/MiuAppContainer.h
+  h_4a474869a69419 9
+  s_bad5f2e632f4ab::t_7da916a451455e 1-8,10-16
+miu.vcxproj.filters
+  s_bad5f2e632f4ab::t_31e66b9086ba14 21-23,29-31,43
+include/MiuAppContainer.cpp
+  s_bad5f2e632f4ab::t_1e3ecc93abbdcd 85-100
+  h_4a474869a69419 78
+  s_bad5f2e632f4ab::t_7da916a451455e 1-19,24-77,79-84,101-122,127-215,219-234
+  s_bad5f2e632f4ab::t_45c2304c1e1661 123-126
+  s_bad5f2e632f4ab::t_5eaf490ccef521 216-218
+  s_bad5f2e632f4ab::t_6ea712dccfb0ad 20-23
+miu.vcxproj
+  s_bad5f2e632f4ab::t_4a1acf4bf5c31f 201-203,211,226
+README.md
+  s_bad5f2e632f4ab::t_57ae4737ff9279 15-16,18-22,24-27,36
+  s_bad5f2e632f4ab::t_c6e7ea5a1bf0ae 23
+  s_bad5f2e632f4ab::t_1b3de36ef2b124 28-35
+  h_4a474869a69419 2,17
+.vscode/settings.json
+  h_4a474869a69419 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ab1794325ac8ee1268579cfc682d997feb2fc858",
+  "prompts": {},
+  "humans": {
+    "h_4a474869a69419": {
+      "author": "millfi <millfi@outlook.jp>"
+    }
+  },
+  "sessions": {
+    "s_bad5f2e632f4ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24904-c6c4-7e10-aa81-67dc25a5dd63",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "millfi <millfi@outlook.jp>"
+    }
+  }
+}
