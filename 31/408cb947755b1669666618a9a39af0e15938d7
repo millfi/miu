@@ -1,0 +1,26 @@
+package/PartialTrust.appxmanifest
+  s_bad5f2e632f4ab::t_591442083a989d 14
+scripts/build_partial_msix.ps1
+  s_bad5f2e632f4ab::t_591442083a989d 17,20-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "31408cb947755b1669666618a9a39af0e15938d7",
+  "prompts": {},
+  "humans": {
+    "h_4a474869a69419": {
+      "author": "millfi <millfi@outlook.jp>"
+    }
+  },
+  "sessions": {
+    "s_bad5f2e632f4ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24904-c6c4-7e10-aa81-67dc25a5dd63",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "millfi <millfi@outlook.jp>"
+    }
+  }
+}
