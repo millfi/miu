@@ -1,0 +1,39 @@
+tests/CMakeLists.txt
+  s_bad5f2e632f4ab::t_310b37e58fafc9 72
+include/MiuAppContainer.h
+  s_bad5f2e632f4ab::t_c9aeaccf081d22 7,12
+include/MiuFileWatch.h
+  s_bad5f2e632f4ab::t_310b37e58fafc9 1-80
+include/MiuAppContainer.cpp
+  s_bad5f2e632f4ab::t_c9aeaccf081d22 154-176
+tests/unit/test_file_watch.cpp
+  s_bad5f2e632f4ab::t_310b37e58fafc9 1-21,29-37
+  s_bad5f2e632f4ab::t_5f9ab96b9b39f1 22-28
+package/PartialTrust.appxmanifest
+  s_bad5f2e632f4ab::t_d53c6763ea9ebb 14
+miu.vcxproj.filters
+  s_bad5f2e632f4ab::t_310b37e58fafc9 32-34
+miu.vcxproj
+  s_bad5f2e632f4ab::t_310b37e58fafc9 212
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "914e523de74a8be1ceaa7cb36082b71d6bf9df08",
+  "prompts": {},
+  "humans": {
+    "h_4a474869a69419": {
+      "author": "millfi <millfi@outlook.jp>"
+    }
+  },
+  "sessions": {
+    "s_bad5f2e632f4ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24904-c6c4-7e10-aa81-67dc25a5dd63",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "millfi <millfi@outlook.jp>"
+    }
+  }
+}
