@@ -1,0 +1,29 @@
+include/MiuAppContainer.h
+  s_bad5f2e632f4ab::t_3c95dbdb286961 5,9-11,16-17
+  s_bad5f2e632f4ab::t_0233aea22a9610 4
+include/MiuAppContainer.cpp
+  s_bad5f2e632f4ab::t_0233aea22a9610 3,155-156,158-163,165,167-187
+package/PartialTrust.appxmanifest
+  s_bad5f2e632f4ab::t_0fd6efc0f70892 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6a8a18d576ddac4a7a12fd1f6188fe1e5033a1d3",
+  "prompts": {},
+  "humans": {
+    "h_4a474869a69419": {
+      "author": "millfi <millfi@outlook.jp>"
+    }
+  },
+  "sessions": {
+    "s_bad5f2e632f4ab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24904-c6c4-7e10-aa81-67dc25a5dd63",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "millfi <millfi@outlook.jp>"
+    }
+  }
+}
