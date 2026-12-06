@@ -1,0 +1,30 @@
+tests/verify_partial_msix.ps1
+  s_f4116500e06b40::t_b90fa5f4ce8f4d 25,32-33,38
+package/PartialTrust.appxmanifest
+  h_4a474869a69419 15
+  s_f4116500e06b40::t_b90fa5f4ce8f4d 34,200
+README.md
+  s_f4116500e06b40::t_b6ad328ff8d3c7 19
+  s_f4116500e06b40::t_b90fa5f4ce8f4d 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "483d8810e7f17c9405e2dafceb33cf4736dc677c",
+  "prompts": {},
+  "humans": {
+    "h_4a474869a69419": {
+      "author": "millfi <millfi@outlook.jp>"
+    }
+  },
+  "sessions": {
+    "s_f4116500e06b40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b7e-fd58-75f3-8253-1110fe4e6b19",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "millfi <millfi@outlook.jp>"
+    }
+  }
+}
