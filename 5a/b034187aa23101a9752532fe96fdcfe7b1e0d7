@@ -1,0 +1,42 @@
+package/PartialTrust.appxmanifest
+  s_eaed449ba8fa75::t_b7ccca861c71af 14
+  s_7687f55399ec49::t_2d317f53496d27 199
+scripts/build_partial_msix.ps1
+  s_7687f55399ec49::t_ecce47f3e12858 32-35
+include/MiuAppContainer.h
+  s_eaed449ba8fa75::t_1a42231480641b 14
+include/MiuAppContainer.cpp
+  s_eaed449ba8fa75::t_1a42231480641b 7-8,117-133
+  s_eaed449ba8fa75::t_f7d436e69989dd 134-135
+README.md
+  h_4a474869a69419 24-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5ab034187aa23101a9752532fe96fdcfe7b1e0d7",
+  "prompts": {},
+  "humans": {
+    "h_4a474869a69419": {
+      "author": "millfi <millfi@outlook.jp>"
+    }
+  },
+  "sessions": {
+    "s_7687f55399ec49": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a06-f600-70f1-8422-87b661720bd2",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "millfi <millfi@outlook.jp>"
+    },
+    "s_eaed449ba8fa75": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b09-4426-76e1-80bf-3570294c61dc",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "millfi <millfi@outlook.jp>"
+    }
+  }
+}
