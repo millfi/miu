@@ -1,0 +1,26 @@
+package/PartialTrust.appxmanifest
+  s_7687f55399ec49::t_bbe670d02d4313 46
+  s_7687f55399ec49::t_e67e431a8362c1 6,9,44-45,47,191
+  h_4a474869a69419 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6c854e1424f8f6a1d7cf48574f3810c6d51dc460",
+  "prompts": {},
+  "humans": {
+    "h_4a474869a69419": {
+      "author": "millfi <millfi@outlook.jp>"
+    }
+  },
+  "sessions": {
+    "s_7687f55399ec49": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a06-f600-70f1-8422-87b661720bd2",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "millfi <millfi@outlook.jp>"
+    }
+  }
+}
