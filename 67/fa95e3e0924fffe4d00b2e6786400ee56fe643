@@ -1,0 +1,37 @@
+package/PartialTrust.appxmanifest
+  s_eaed449ba8fa75::t_445ea107689d3f 6,10,24,34-35
+  h_4a474869a69419 15
+  s_eaed449ba8fa75::t_4dbd7476ef7d4f 201
+tests/verify_partial_msix.ps1
+  s_eaed449ba8fa75::t_4dbd7476ef7d4f 32-33,38
+  s_eaed449ba8fa75::t_445ea107689d3f 21-23,26
+  s_eaed449ba8fa75::t_a85321c25663d2 24-25,28-30,34-37
+include/MiuAppContainer.cpp
+  s_eaed449ba8fa75::t_7bcec51ee74a6e 173-181
+  s_eaed449ba8fa75::t_34fac813f6e31c 204-205,211,213-217
+  s_eaed449ba8fa75::t_7c72a9829ec0a8 206-210,212
+README.md
+  s_eaed449ba8fa75::t_a85321c25663d2 17
+  s_eaed449ba8fa75::t_8b4a10b14ad38c 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "67fa95e3e0924fffe4d00b2e6786400ee56fe643",
+  "prompts": {},
+  "humans": {
+    "h_4a474869a69419": {
+      "author": "millfi <millfi@outlook.jp>"
+    }
+  },
+  "sessions": {
+    "s_eaed449ba8fa75": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b09-4426-76e1-80bf-3570294c61dc",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "millfi <millfi@outlook.jp>"
+    }
+  }
+}
