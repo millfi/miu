@@ -57,21 +57,30 @@ msbuild miu.sln /p:Configuration=Release /p:Platform=x64
 
 #### 開発用 MSIX の作成
 
-Visual Studio の C++ ビルドツール、Windows アプリ パッケージ ツール、Windows SDK 10.0.26100.0 を用意し、リポジトリのルートから PowerShell で実行します。
+Visual Studio の C++ ビルドツール、Windows アプリ パッケージ ツール、Windows SDK 10.0.26100.0、`winapp` CLI を用意します。リポジトリのルートで PowerShell を開き、次の順に実行してください。
+
+`winapp` がない場合は `winget install Microsoft.winappcli --source winget` でインストールできます（[公式手順](https://learn.microsoft.com/windows/apps/dev-tools/winapp-cli/)）。
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts\build-dev-package.ps1
+# 初回のみ：開発用の自己署名証明書を作成
+winapp cert generate --manifest .\package\Package.appxmanifest --output .\miu-development.pfx --export-cer
+
+# 署名済み MSIX をビルド（2 回目以降も同じ証明書を使用）
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\build-dev-package.ps1 -Certificate .\miu-development.pfx
+
+# 管理者として開いた PowerShell で実行：証明書を信頼する（初回のみ）
+Import-Certificate -FilePath .\miu-development.cer -CertStoreLocation Cert:\LocalMachine\TrustedPeople
+
+# インストールする場合（通常の PowerShell で実行可能）
+Add-AppxPackage .\out\miu-development-x64.msix
+
+# または、GUI インストーラーを開く
+Invoke-Item .\out\miu-development-x64.msix
 ```
 
-既存の Store 用パッケージプロジェクトから x64 の開発用パッケージを作成し、`package/AppPackages/Development/miu_<version>_x64.msix` に出力します。プロジェクトが生成する APPX を MSIX 拡張子でコピーしたものです。初回は現在のユーザーの個人証明書ストアに自己署名のコード署名証明書を作成します。公開証明書 `miu-development.cer`、秘密鍵を含む `miu-development.pfx` とそのパスワード `miu-development-password.txt` はリポジトリ直下に保存され、Git の追跡対象から除外されます。秘密鍵とパスワードは安全に保管してください。
+`winapp` が作成する PFX の既定パスワードは開発用の `password` です。以前の手順で作成した `miu-development.pfx` と `miu-development-password.txt` が既にある場合は証明書の生成を省略してください。ビルドスクリプトはそのパスワードファイルを優先して読み込みます。証明書と秘密鍵は Git の追跡対象から除外されます。
 
-再ビルドには表示されたサムプリントで同じ証明書を指定します。
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts\build-dev-package.ps1 -CertificateThumbprint <サムプリント>
-```
-
-インストールするには自己署名証明書をインストール先で信頼させる必要があります。証明書の信頼設定は自動変更しません。この開発用パッケージは Store 版と同じ ID とバージョンを使用するため、既存の Store 版がある環境での共存や更新は事前に確認してください。
+既存の Store 用パッケージプロジェクトを使用し、生成された APPX を MSIX 拡張子でコピーします。現時点では full trust のパッケージです。Store 版と同じ ID とバージョンを使用するため、既存の Store 版がある環境での共存や更新は事前に確認してください。
 
 <details>
 <summary><code>ced.lib</code> をソースから再ビルドする場合</summary>

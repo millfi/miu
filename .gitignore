@@ -227,6 +227,7 @@ _pkginfo.txt
 /miu-development.cer
 /miu-development.pfx
 /miu-development-password.txt
+/out/
 
 # Visual Studio cache files
 # files ending in .cache can be ignored
