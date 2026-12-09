@@ -6,7 +6,9 @@
   xmlns:uap3="http://schemas.microsoft.com/appx/manifest/uap/windows10/3"
   xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
   xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10"
-  IgnorableNamespaces="uap uap3 rescap desktop">
+  xmlns:desktop9="http://schemas.microsoft.com/appx/manifest/desktop/windows10/9"
+  xmlns:com="http://schemas.microsoft.com/appx/manifest/com/windows10"
+  IgnorableNamespaces="uap uap3 rescap desktop desktop9 com">
 	
   <Identity
     Name="18872KENJI.8904025CBD33"
@@ -21,7 +23,7 @@
 
   <Dependencies>
     <TargetDeviceFamily Name="Windows.Universal" MinVersion="10.0.0.0" MaxVersionTested="10.0.0.0" />
-    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.14393.0" MaxVersionTested="10.0.19041.0" />
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.14393.0" MaxVersionTested="10.0.26100.0" />
   </Dependencies>
 
   <Resources>
@@ -43,6 +45,18 @@
       </uap:VisualElements>
 
 		<Extensions>
+			<com:Extension Category="windows.comServer">
+				<com:ComServer>
+					<com:SurrogateServer DisplayName="miu context menu">
+						<com:Class Id="E626D836-39F0-49B2-A62D-BB2A65E3B95C" Path="miu-shell\miu-shell.dll" ThreadingModel="STA" />
+					</com:SurrogateServer>
+				</com:ComServer>
+			</com:Extension>
+			<desktop9:Extension Category="windows.fileExplorerClassicContextMenuHandler">
+				<desktop9:FileExplorerClassicContextMenuHandler>
+					<desktop9:ExtensionHandler Type="*" Clsid="E626D836-39F0-49B2-A62D-BB2A65E3B95C" />
+				</desktop9:FileExplorerClassicContextMenuHandler>
+			</desktop9:Extension>
 			<uap3:Extension Category="windows.appExecutionAlias">
 				<uap3:AppExecutionAlias>
 					<desktop:ExecutionAlias Alias="miu.exe" />

@@ -1,0 +1,4 @@
+LIBRARY "miu-shell"
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow PRIVATE

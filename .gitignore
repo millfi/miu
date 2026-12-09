@@ -222,6 +222,11 @@ _pkginfo.txt
 *.appx
 *.appxbundle
 *.appxupload
+*.msix
+*.msixbundle
+/miu-development.cer
+/miu-development.pfx
+/miu-development-password.txt
 
 # Visual Studio cache files
 # files ending in .cache can be ignored

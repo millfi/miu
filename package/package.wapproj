@@ -187,5 +187,6 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\miu.vcxproj" />
+    <ProjectReference Include="..\shell\miu-shell.vcxproj" />
   </ItemGroup>
 </Project>
